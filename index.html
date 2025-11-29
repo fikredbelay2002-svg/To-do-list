@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple To-Do List</title>
+  <style>
+    body { font-family: Arial; }
+    li { margin: 5px 0; }
+     
+  </style>
+</head>
+<body>
+  <h2>My To-Do List</h2>
+  <input id="taskInput" type="text" placeholder="Enter task">
+  <button onclick="addTask()">Add</button>
+  <ul id="taskList"></ul>
+
+  <script>
+    function addTask() {
+      let input = document.getElementById("taskInput");
+      let task = input.value;
+      if(task) {
+        let li = document.createElement("li");
+        li.textContent = task;
+        document.getElementById("taskList").appendChild(li);
+        input.value = "";
+      }
+    }
+  </script>
+ 
+</body>
+<p>Contact me using</p> 
+ <p>Instagram  @fikre2002</p>
+ <p>Telegram href @Jhoni2002</p>
+ <p>Email fikredbelay2002@gmail.com</p>
+ <p>Phone number +251956807578</p>
+ <p>Adress Debre Birhan, Ethiopia</p>
+  
+</html>
